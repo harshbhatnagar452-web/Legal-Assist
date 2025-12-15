@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Assist | Law Student Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="disclaimer-modal" class="modal">
+        <div class="modal-content">
+            <h2>Important Disclaimer</h2>
+            <p>In accordance with Bar Council of India rules, this website is for informational purposes only. By clicking "Enter", you confirm you are seeking information voluntarily.</p>
+            <button onclick="closeModal()" class="btn">Enter Site</button>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">LEGAL<span>ASSIST</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Simplify Your Legal Paperwork</h1>
+        <p>Professional assistance for Online Challans, Notary, and Property Registry.</p>
+        <div class="hero-btns">
+            <a href="#services" class="btn">View Fees</a>
+            <a href="#contact" class="btn btn-alt">Submit Documents</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=500&q=80" alt="Legal Professional">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <div class="accent-line"></div>
+                <p>I am a final-year law student dedicated to making legal services accessible and transparent. I specialize in administrative legal tasks that often cause confusion for consumers.</p>
+                <div class="mission-box">
+                    <h4>Why Work With Me?</h4>
+                    <ul>
+                        <li>✓ <strong>Accuracy:</strong> Rigorous document vetting.</li>
+                        <li>✓ <strong>Speed:</strong> Same-day processing for Notary/Challans.</li>
+                        <li>✓ <strong>Ethics:</strong> Full compliance with legal standards.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services & Fees</h2>
+        <div class="service-grid">
+            <div class="card">
+                <h3>Online Challan</h3>
+                <p class="price">From ₹200</p>
+                <p>Resolution of traffic fines and municipal notices online.</p>
+            </div>
+            <div class="card">
+                <h3>Notary & Affidavit</h3>
+                <p class="price">From ₹500</p>
+                <p>Professional drafting and doorstep notary assistance.</p>
+            </div>
+            <div class="card">
+                <h3>E-Stamp & Registry</h3>
+                <p class="price">Market Rates</p>
+                <p>House registry assistance and procurement of E-Stamps.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="upload-section">
+        <div class="form-container">
+            <h2>Document Submission</h2>
+            <p>Upload your files here. I will review them and contact you via WhatsApp.</p>
+            <form id="legalForm">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="tel" placeholder="WhatsApp Number" required>
+                <select required>
+                    <option value="">Select Service Needed</option>
+                    <option value="challan">Challan Payment</option>
+                    <option value="notary">Notary/Affidavit</option>
+                    <option value="registry">House Registry</option>
+                </select>
+                <label for="file">Upload ID/Document (PDF or Image):</label>
+                <input type="file" id="file" required>
+                <div id="previewArea"></div>
+	    <form id="legalForm">
+                <input type="text" placeholder="Your Query">
+                <button type="submit" class="btn">Send Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Legal Assist Portal | All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/+918700508480" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat" width="40">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
